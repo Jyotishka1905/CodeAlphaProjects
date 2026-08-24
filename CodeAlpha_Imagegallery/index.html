@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Image Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>📸 Image Gallery</h1>
+        <p>Explore beautiful images from different categories</p>
+    </header>
+
+    <!-- Category Filters -->
+    <section class="filters">
+
+    <button class="filter-btn active" data-category="all">
+        All
+    </button>
+
+    <button class="filter-btn" data-category="nature">
+        🌿 Nature
+    </button>
+
+    <button class="filter-btn" data-category="animals">
+        🐾 Animals
+    </button>
+
+    <button class="filter-btn" data-category="city">
+        🏙️ City
+    </button>
+
+    <button class="filter-btn" data-category="travel">
+        ✈️ Travel
+    </button>
+
+    <button class="filter-btn" data-category="space">
+        🚀 Space
+    </button>
+
+    <button class="filter-btn" data-category="food">
+        🍕 Food
+    </button>
+
+</section>
+    <!-- Gallery -->
+    <main class="gallery">
+
+    <!-- Nature -->
+    <div class="gallery-item" data-category="nature">
+        <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7"
+             alt="Mountain landscape">
+    </div>
+
+    <div class="gallery-item" data-category="nature">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb"
+             alt="Mountain lake">
+    </div>
+
+    <div class="gallery-item" data-category="nature">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e"
+             alt="Green forest">
+    </div>
+
+    <div class="gallery-item" data-category="nature">
+        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b"
+             alt="Mountain valley">
+    </div>
+
+    <div class="gallery-item" data-category="nature">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+             alt="Beautiful beach">
+    </div>
+
+    <div class="gallery-item" data-category="nature">
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e"
+             alt="Lake and mountains">
+    </div>
+
+
+    <!-- Animals -->
+    <div class="gallery-item" data-category="animals">
+        <img src="https://images.unsplash.com/photo-1552053831-71594a27632d"
+             alt="Cute dog">
+    </div>
+
+    <div class="gallery-item" data-category="animals">
+        <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131"
+             alt="Cat">
+    </div>
+
+    <div class="gallery-item" data-category="animals">
+        <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1"
+             alt="Dog portrait">
+    </div>
+
+    <div class="gallery-item" data-category="animals">
+        <img src="https://images.unsplash.com/photo-1452570053594-1b985d6ea890"
+             alt="Colorful bird">
+    </div>
+
+    <div class="gallery-item" data-category="animals">
+        <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a"
+             alt="Golden dog">
+    </div>
+
+    <div class="gallery-item" data-category="animals">
+        <img src="https://images.unsplash.com/photo-1474511320723-9a56873867b5"
+             alt="Fox in nature">
+    </div>
+
+
+    <!-- City -->
+    <div class="gallery-item" data-category="city">
+        <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df"
+             alt="City skyline">
+    </div>
+
+    <div class="gallery-item" data-category="city">
+        <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000"
+             alt="City street">
+    </div>
+
+    <div class="gallery-item" data-category="city">
+        <img src="https://images.unsplash.com/photo-1514565131-fce0801e5785"
+             alt="Modern city">
+    </div>
+
+    <div class="gallery-item" data-category="city">
+        <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b"
+             alt="City buildings">
+    </div>
+
+    <div class="gallery-item" data-category="city">
+        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390"
+             alt="Urban buildings">
+    </div>
+
+    <div class="gallery-item" data-category="city">
+        <img src="https://images.unsplash.com/photo-1494522358652-f30e61a60313"
+             alt="City architecture">
+    </div>
+
+
+    <!-- Travel -->
+    <div class="gallery-item" data-category="travel">
+        <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e"
+             alt="Travel landscape">
+    </div>
+
+    <div class="gallery-item" data-category="travel">
+        <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1"
+             alt="Travel destination">
+    </div>
+
+    <div class="gallery-item" data-category="travel">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
+             alt="Road trip">
+    </div>
+
+    <div class="gallery-item" data-category="travel">
+        <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828"
+             alt="Travel backpack">
+    </div>
+
+    <div class="gallery-item" data-category="travel">
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470"
+             alt="Mountain travel">
+    </div>
+
+    <div class="gallery-item" data-category="travel">
+        <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff"
+             alt="Travel destination">
+    </div>
+
+
+    <!-- Space -->
+    <div class="gallery-item" data-category="space">
+        <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa"
+             alt="Earth from space">
+    </div>
+
+    <div class="gallery-item" data-category="space">
+        <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564"
+             alt="Galaxy">
+    </div>
+
+    <div class="gallery-item" data-category="space">
+        <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78"
+             alt="Night sky">
+    </div>
+
+    <div class="gallery-item" data-category="space">
+        <img src="https://images.unsplash.com/photo-1516339901601-2e1b62dc0c45"
+             alt="Moon in space">
+    </div>
+
+    <div class="gallery-item" data-category="space">
+        <img src="https://images.unsplash.com/photo-1464802686167-b939a6910659"
+             alt="Stars">
+    </div>
+
+    <div class="gallery-item" data-category="space">
+        <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3"
+             alt="Starry night">
+    </div>
+
+
+    <!-- Food -->
+    <div class="gallery-item" data-category="food">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591"
+             alt="Pizza">
+    </div>
+
+    <div class="gallery-item" data-category="food">
+        <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307"
+             alt="Delicious dessert">
+    </div>
+
+    <div class="gallery-item" data-category="food">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085"
+             alt="Coffee">
+    </div>
+
+    <div class="gallery-item" data-category="food">
+        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c"
+             alt="Healthy food">
+    </div>
+
+    <div class="gallery-item" data-category="food">
+        <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352"
+             alt="Fresh vegetables">
+    </div>
+
+    <div class="gallery-item" data-category="food">
+        <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187"
+             alt="Chocolate cake">
+    </div>
+
+</main>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+
+        <button class="close-btn" id="closeBtn">
+            &times;
+        </button>
+
+        <button class="nav-btn prev" id="prevBtn">
+            &#10094;
+        </button>
+
+        <img id="lightboxImage" src="" alt="">
+
+        <button class="nav-btn next" id="nextBtn">
+            &#10095;
+        </button>
+
+    </div>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Image Gallery | Frontend Development Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,307 @@
+/* ------------------------------
+   General Styling
+--------------------------------*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f5f5;
+    color: #222;
+}
+
+
+/* ------------------------------
+   Header
+--------------------------------*/
+
+header {
+    text-align: center;
+    padding: 45px 20px 25px;
+}
+
+header h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #666;
+    font-size: 18px;
+}
+
+
+/* ------------------------------
+   Filter Buttons
+--------------------------------*/
+
+.filters {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin: 20px auto 35px;
+    padding: 0 15px;
+}
+
+.filter-btn {
+    border: none;
+    padding: 11px 22px;
+    border-radius: 25px;
+    background: white;
+    color: #333;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s ease;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.filter-btn:hover {
+    transform: translateY(-2px);
+}
+
+.filter-btn.active {
+    background: #222;
+    color: white;
+}
+
+
+/* ------------------------------
+   Gallery
+--------------------------------*/
+
+.gallery {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.gallery-item {
+    height: 250px;
+    overflow: hidden;
+    border-radius: 12px;
+    cursor: pointer;
+    background: #ddd;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+    transition: transform 0.5s ease,
+                filter 0.5s ease;
+}
+
+
+/* Hover Effect */
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+    filter: brightness(0.75);
+}
+
+
+/* ------------------------------
+   Lightbox
+--------------------------------*/
+
+.lightbox {
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.92);
+
+    display: none;
+    align-items: center;
+    justify-content: center;
+
+    z-index: 1000;
+}
+
+.lightbox.show {
+    display: flex;
+}
+
+#lightboxImage {
+    max-width: 80%;
+    max-height: 80vh;
+
+    object-fit: contain;
+
+    border-radius: 8px;
+
+    animation: zoomIn 0.3s ease;
+}
+
+
+/* ------------------------------
+   Lightbox Buttons
+--------------------------------*/
+
+.close-btn {
+    position: absolute;
+    top: 25px;
+    right: 35px;
+
+    background: transparent;
+    border: none;
+
+    color: white;
+    font-size: 45px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.close-btn:hover {
+    transform: scale(1.2);
+}
+
+
+.nav-btn {
+    position: absolute;
+
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 50px;
+    height: 50px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.2);
+
+    color: white;
+
+    font-size: 25px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.nav-btn:hover {
+    background: rgba(255, 255, 255, 0.4);
+}
+
+.prev {
+    left: 30px;
+}
+
+.next {
+    right: 30px;
+}
+
+
+/* ------------------------------
+   Animation
+--------------------------------*/
+
+@keyframes zoomIn {
+
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+}
+
+
+/* ------------------------------
+   Footer
+--------------------------------*/
+
+footer {
+    text-align: center;
+
+    padding: 35px 20px;
+
+    margin-top: 50px;
+
+    color: #777;
+
+    font-size: 14px;
+}
+
+
+/* ------------------------------
+   Tablet
+--------------------------------*/
+
+@media (max-width: 900px) {
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* ------------------------------
+   Mobile
+--------------------------------*/
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    header p {
+        font-size: 15px;
+    }
+
+    .gallery {
+        width: 92%;
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item {
+    height: 280px;
+    overflow: hidden;
+    border-radius: 14px;
+    cursor: pointer;
+    background: #ddd;
+}
+
+    #lightboxImage {
+        max-width: 90%;
+        max-height: 70vh;
+    }
+
+    .nav-btn {
+        width: 42px;
+        height: 42px;
+        font-size: 20px;
+    }
+
+    .prev {
+        left: 10px;
+    }
+
+    .next {
+        right: 10px;
+    }
+
+    .close-btn {
+        top: 15px;
+        right: 20px;
+    }
+
+}
